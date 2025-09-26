@@ -1,16 +1,13 @@
-## Hi there 👋
+Hello, I'm Simeon Le Roux.
+🎓 I am a Software Engineering student at Belgium Campus ITversity.
+🌱 I am passionate in solving problems and finding IT related patterns for optimisation purposses. 
+💼 I am currently seeking internship/graduate opportunities in software development and data analytics
 
-<!--
-**Simeon1619/Simeon1619** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Skills
+Programming : C#, C++, Java, R, MongoDB, HTML, CSS, JavaScript, SQL, PowerBI 
+Tools: Git, GitHub, MS Office Suite
+📂 Projects
+https://github.com/Simeon1619/DeRouxOPTOM
+https://github.com/Simeon1619/Sign-language
+CV
+[CV Simeon le Roux.pdf](https://github.com/user-attachments/files/22559844/CV.Simeon.le.Roux.pdf)
