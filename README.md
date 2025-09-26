@@ -10,4 +10,4 @@ Tools: Git, GitHub, MS Office Suite
 https://github.com/Simeon1619/DeRouxOPTOM
 https://github.com/Simeon1619/Sign-language
 CV
-[CV Simeon le Roux.pdf](https://github.com/user-attachments/files/22559844/CV.Simeon.le.Roux.pdf)
+[Simeon Le Roux CV.pdf](https://github.com/user-attachments/files/22560262/Simeon.Le.Roux.CV.pdf)
